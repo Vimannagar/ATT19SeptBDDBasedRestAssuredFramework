@@ -1,0 +1,218 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/3/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Dec 03 22:00:55 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>0 seconds (652 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runner.PlaylistRunner.runScenario()'><b>runScenario</b><br>Test class: runner.PlaylistRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify if fetch playlist is working", "validate playlist apis"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GET playlist api payload&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GET playlist api payload&quot;)
+public void get_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;user calls with GET http request&quot;)
+public void user_calls_with_get_http_request() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;API call executes with status code {int}&quot;)
+public void api_call_executes_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GET playlist api payload(file:///C:/Users/Gourav/eclipse-workspace/ATT19SeptBDDBasedRestAssuredFramework/src/test/resources/spotifyfeature/Playlist.feature:8)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2118255842", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2118255842'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GET playlist api payload&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GET playlist api payload&quot;)
+public void get_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;user calls with GET http request&quot;)
+public void user_calls_with_get_http_request() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;API call executes with status code {int}&quot;)
+public void api_call_executes_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GET playlist api payload(file:///C:/Users/Gourav/eclipse-workspace/ATT19SeptBDDBasedRestAssuredFramework/src/test/resources/spotifyfeature/Playlist.feature:8)
+</pre></div></td>
+<td>0</td>
+<td>runner.PlaylistRunner@3270d194</td></tr>
+<tr>
+<td title='runner.PlaylistRunner.runScenario()'><b>runScenario</b><br>Test class: runner.PlaylistRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify if update playlist is working", "validate playlist apis"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;update playlist api payload&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;update playlist api payload&quot;)
+public void update_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;user calls with PUT http request&quot;)
+public void user_calls_with_put_http_request() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;API call should executes with status code {int}&quot;)
+public void api_call_should_executes_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.update playlist api payload(file:///C:/Users/Gourav/eclipse-workspace/ATT19SeptBDDBasedRestAssuredFramework/src/test/resources/spotifyfeature/Playlist.feature:13)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1947020920", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1947020920'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;update playlist api payload&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;update playlist api payload&quot;)
+public void update_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;user calls with PUT http request&quot;)
+public void user_calls_with_put_http_request() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;API call should executes with status code {int}&quot;)
+public void api_call_should_executes_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.update playlist api payload(file:///C:/Users/Gourav/eclipse-workspace/ATT19SeptBDDBasedRestAssuredFramework/src/test/resources/spotifyfeature/Playlist.feature:13)
+</pre></div></td>
+<td>0</td>
+<td>runner.PlaylistRunner@3270d194</td></tr>
+<tr>
+<td title='runner.PlaylistRunner.runScenario()'><b>runScenario</b><br>Test class: runner.PlaylistRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify if create playlist is working", "validate playlist apis"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;create playlist api payload&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;create playlist api payload&quot;)
+public void create_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;user calls with POST http request for create playlist&quot;)
+public void user_calls_with_post_http_request_for_create_playlist() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;API call executed with status code {int}&quot;)
+public void api_call_executed_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.create playlist api payload(file:///C:/Users/Gourav/eclipse-workspace/ATT19SeptBDDBasedRestAssuredFramework/src/test/resources/spotifyfeature/Playlist.feature:3)
+</pre></div><a href='#' onClick='toggleBox("stack-trace661047965", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace661047965'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;create playlist api payload&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;create playlist api payload&quot;)
+public void create_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;user calls with POST http request for create playlist&quot;)
+public void user_calls_with_post_http_request_for_create_playlist() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;API call executed with status code {int}&quot;)
+public void api_call_executed_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.create playlist api payload(file:///C:/Users/Gourav/eclipse-workspace/ATT19SeptBDDBasedRestAssuredFramework/src/test/resources/spotifyfeature/Playlist.feature:3)
+</pre></div></td>
+<td>0</td>
+<td>runner.PlaylistRunner@3270d194</td></tr>
+</table><p>
+</body>
+</html>

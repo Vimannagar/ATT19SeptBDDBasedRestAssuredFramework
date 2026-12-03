@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="0" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-03T22:00:55 IST" name="Default suite" finished-at="2026-12-03T22:00:56 IST" duration-ms="652">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.PlaylistRunner@3270d194]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-12-03T22:00:55 IST" name="Default test" finished-at="2026-12-03T22:00:56 IST" duration-ms="652">
+      <class name="runner.PlaylistRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.PlaylistRunner@3270d194]" started-at="2026-12-03T22:00:55 IST" name="setUpClass" finished-at="2026-12-03T22:00:56 IST" duration-ms="371" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@5629510]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.PlaylistRunner@3270d194]" started-at="2026-12-03T22:00:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-03T22:00:56 IST" duration-ms="188" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify if create playlist is working"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["validate playlist apis"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'create playlist api payload' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("create playlist api payload")
+public void create_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user calls with POST http request for create playlist")
+public void user_calls_with_post_http_request_for_create_playlist() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("API call executed with status code {int}")
+public void api_call_executed_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'create playlist api payload' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("create playlist api payload")
+public void create_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user calls with POST http request for create playlist")
+public void user_calls_with_post_http_request_for_create_playlist() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("API call executed with status code {int}")
+public void api_call_executed_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.create playlist api payload(file:///C:/Users/Gourav/eclipse-workspace/ATT19SeptBDDBasedRestAssuredFramework/src/test/resources/spotifyfeature/Playlist.feature:3)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.PlaylistRunner@3270d194]" started-at="2026-12-03T22:00:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-03T22:00:56 IST" duration-ms="8" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify if fetch playlist is working"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["validate playlist apis"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'GET playlist api payload' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("GET playlist api payload")
+public void get_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user calls with GET http request")
+public void user_calls_with_get_http_request() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("API call executes with status code {int}")
+public void api_call_executes_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'GET playlist api payload' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("GET playlist api payload")
+public void get_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user calls with GET http request")
+public void user_calls_with_get_http_request() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("API call executes with status code {int}")
+public void api_call_executes_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.GET playlist api payload(file:///C:/Users/Gourav/eclipse-workspace/ATT19SeptBDDBasedRestAssuredFramework/src/test/resources/spotifyfeature/Playlist.feature:8)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.PlaylistRunner@3270d194]" started-at="2026-12-03T22:00:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-03T22:00:56 IST" duration-ms="8" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify if update playlist is working"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["validate playlist apis"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'update playlist api payload' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("update playlist api payload")
+public void update_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user calls with PUT http request")
+public void user_calls_with_put_http_request() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("API call should executes with status code {int}")
+public void api_call_should_executes_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'update playlist api payload' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("update playlist api payload")
+public void update_playlist_api_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user calls with PUT http request")
+public void user_calls_with_put_http_request() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("API call should executes with status code {int}")
+public void api_call_should_executes_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.update playlist api payload(file:///C:/Users/Gourav/eclipse-workspace/ATT19SeptBDDBasedRestAssuredFramework/src/test/resources/spotifyfeature/Playlist.feature:13)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.PlaylistRunner@3270d194]" started-at="2026-12-03T22:00:56 IST" name="tearDownClass" finished-at="2026-12-03T22:00:56 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.PlaylistRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
