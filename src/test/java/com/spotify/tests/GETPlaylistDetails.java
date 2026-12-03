@@ -17,7 +17,7 @@ public class GETPlaylistDetails {
 	Response resp = RestAssured.given()
 			
 			
-			.header("Authorization", "Bearer BQCx1arR1YOFc_LHYBH7nYj2puRVKiwnzClrqx-K55agAXp2BTtD9RFZtAHLnNidhQSjS-NYUSmijTWkG2RaYWfCdygC6gpHkLE7phKyJwk3sOGqlRHnlQ9VIfk8SR2Yv4P91W9Az5oMaTQ3iKdMqZxE_SUrG9Z6VungsPXCeRC8f3crdzo2EHmiW_SN8Iq7QUY_VjVeMCRPz_7Nt0EbXpQPVxJgmPsbJEzYaKyJXqS2WKIw-O7XR_nU_fUi13MBwiETq4iJLOd3FxKjz9M-Xgx7X33lv_dNno-Pr71aZBy6yG7E9scdQlBPlwPAkmElnSYY_sixSfkz0Uc")
+			.header("Authorization", "Bearer token")
 			
 			.log().all()
 			
