@@ -1,10 +1,19 @@
 package authmanager;
 
+import java.io.IOException;
+import java.security.InvalidKeyException;
+import java.security.NoSuchAlgorithmException;
 import java.time.Instant;
 import java.util.HashMap;
 
+import javax.crypto.BadPaddingException;
+import javax.crypto.IllegalBlockSizeException;
+import javax.crypto.NoSuchPaddingException;
+
 import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
+import utility.CryptoUtils;
+import utility.ReadProperty;
 
 import static io.restassured.RestAssured.*;
 
@@ -13,7 +22,7 @@ public class TokenGenerator {
 	static String accessToken;
 	static Instant expiry_time;
 	
-	public static String getToken()
+	public static String getToken() throws IOException, InvalidKeyException, NoSuchAlgorithmException, NoSuchPaddingException, IllegalBlockSizeException, BadPaddingException
 	{
 		if(accessToken == null || Instant.now().isAfter(expiry_time))
 				{
@@ -41,13 +50,30 @@ public class TokenGenerator {
 	
 	
 	
-	public static Response renewToken()
+	public static Response renewToken() throws IOException, InvalidKeyException, NoSuchAlgorithmException, NoSuchPaddingException, IllegalBlockSizeException, BadPaddingException
 	{
+		String en_refresh_token = ReadProperty.getPropertyData("refresh_token");
+		String en_client_id = ReadProperty.getPropertyData("client_id");
+		String en_client_secret = ReadProperty.getPropertyData("client_secret");
+		
+		String refreshToken = CryptoUtils.decryptData(en_refresh_token);
+		
+		System.out.println(refreshToken);
+		
+		String client_id = CryptoUtils.decryptData(en_client_id);
+		
+		System.out.println(client_id);
+		
+		String client_secret = CryptoUtils.decryptData(en_client_secret);
+		
+		System.out.println(client_secret);
+		
+		
 		HashMap<String , String> param = new HashMap<String, String>();
 		param.put("grant_type", "refresh_token");
-		param.put("refresh_token", "ref_token");
-		param.put("client_id", "client_id");
-		param.put("client_secret", "client_secret");
+		param.put("refresh_token", refreshToken);
+		param.put("client_id",   client_id);
+		param.put("client_secret",  client_secret);
 		
 		baseURI = "https://accounts.spotify.com";
 		
@@ -88,7 +114,7 @@ public class TokenGenerator {
 		
 	}
 	
-	public static void main(String[] args) {
+	public static void main(String[] args) throws IOException, InvalidKeyException, NoSuchAlgorithmException, NoSuchPaddingException, IllegalBlockSizeException, BadPaddingException {
 		renewToken();
 	}
 

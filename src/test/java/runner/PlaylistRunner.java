@@ -7,9 +7,9 @@ import io.cucumber.testng.CucumberOptions;
 		
 		features = {"src\\test\\resources\\spotifyfeature"},
 		
-		glue = {"steps"},
+		glue = {"com.spotify.tests"},
 		
-		plugin = {"pretty"}
+		plugin = {"pretty", "io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"}
 		
 		
 		

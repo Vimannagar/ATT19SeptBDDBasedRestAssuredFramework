@@ -12,4 +12,4 @@ Then API call executes with status code 200
 Scenario: verify if update playlist is working
 Given update playlist api payload
 When user calls with PUT http request
-Then API call should executes with status code 200
+Then API call should executes with status code 201

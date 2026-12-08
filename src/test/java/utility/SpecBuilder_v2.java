@@ -1,6 +1,16 @@
 package utility;
 
+import java.io.IOException;
+import java.security.InvalidKeyException;
+import java.security.NoSuchAlgorithmException;
+
+import javax.crypto.BadPaddingException;
+import javax.crypto.IllegalBlockSizeException;
+import javax.crypto.NoSuchPaddingException;
+
 import authmanager.TokenGenerator;
+import io.qameta.allure.Step;
+import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.builder.RequestSpecBuilder;
 import io.restassured.builder.ResponseSpecBuilder;
 import io.restassured.filter.log.LogDetail;
@@ -9,7 +19,8 @@ import io.restassured.specification.ResponseSpecification;
 
 public class SpecBuilder_v2 {
 	
-	public static RequestSpecification reqSpec() {
+	@Step
+	public static RequestSpecification reqSpec() throws IOException, InvalidKeyException, NoSuchAlgorithmException, NoSuchPaddingException, IllegalBlockSizeException, BadPaddingException {
 	return new RequestSpecBuilder()
 
 				.addHeader("Content-Type", "application/json")
@@ -19,6 +30,8 @@ public class SpecBuilder_v2 {
 				.setBaseUri("https://api.spotify.com")
 
 				.setBasePath("v1")
+				
+				.addFilter(new AllureRestAssured())
 
 				.log(LogDetail.ALL)
 
@@ -28,13 +41,14 @@ public class SpecBuilder_v2 {
 	}
 
 	
-	public static ResponseSpecification resSpec()
+	@Step
+	public static ResponseSpecification resSpec(int expectedStatusCode)
 	{
 		return new ResponseSpecBuilder()
 
 		.expectContentType("application/json")
 
-		.expectStatusCode(200)
+		.expectStatusCode(expectedStatusCode)
 
 		.log(LogDetail.ALL)
 		
